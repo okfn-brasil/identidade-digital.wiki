@@ -20,9 +20,9 @@ A motivação para criar "regrinhas" e recomendações é que a OKBr ainda carec
 
 ## Recomendações
 
-* As [issues](https://github.com/okfn-brasil/identidade-digital/issues) são para discutir _bugs_ e _enhancements_. Ver [_issue 1_](https://github.com/okfn-brasil/identidade-digital/issues/1)
+* As [issues](https://github.com/okfn-brasil/identidade-digital/issues) são para discutir _bugs_ e _enhancements_. Ver [_issue 1_](https://github.com/okfn-brasil/identidade-digital/issues/1).
 
-* Outros assuntos devem ser antes introduzidos no [DiscussOKBr](https://discuss.okfn.org/t/manifesto-sobre-identificacao-digital-no-brasil/4203).
+* Outros assuntos devem ser antes introduzidos no [DiscussOKBr](https://discuss.okfn.org/t/manifesto-sobre-identificacao-digital-no-brasil/4203). . Ver [_issue 1_](https://github.com/okfn-brasil/identidade-digital/issues/1).
 
 
 * ...
