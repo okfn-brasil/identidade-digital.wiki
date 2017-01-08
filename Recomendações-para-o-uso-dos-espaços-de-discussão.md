@@ -20,12 +20,12 @@ A motivação para criar "regrinhas" e recomendações é que a OKBr ainda carec
 
 ## Recomendações
 
-* As [issues](https://github.com/okfn-brasil/identidade-digital/issues) são para discutir _bugs_ e _enhancements_. Ver [_issue 1_](https://github.com/okfn-brasil/identidade-digital/issues/1).
+* As [issues](https://github.com/okfn-brasil/identidade-digital/issues) são para discutir _bugs_ e _enhancements_. [ver [conclusões _issue 1_](https://github.com/okfn-brasil/identidade-digital/issues/1)]
 
-* Outros assuntos devem ser antes introduzidos no [DiscussOKBr](https://discuss.okfn.org/t/manifesto-sobre-identificacao-digital-no-brasil/4203). . Ver [_issue 1_](https://github.com/okfn-brasil/identidade-digital/issues/1).
+* Outros assuntos devem ser antes introduzidos no [DiscussOKBr](https://discuss.okfn.org/t/manifesto-sobre-identificacao-digital-no-brasil/4203). [ver [conclusões _issue 1_](https://github.com/okfn-brasil/identidade-digital/issues/1)]
 
-* Evitar textos longos ou copia/cola excessiva nos posts (das issues ou DiscussOKBR), prefirindo o uso de links. Em caso de textos relevantes para esclarecimento conceitual, definições, revisão bibliográfica, etc. postar aqui nesta Wiki do *git do projeto* como tópico com prefixo "Glossário:". Ver [_issue 5_](https://github.com/okfn-brasil/identidade-digital/issues/5).
+* Evitar textos longos ou copia/cola excessiva nos posts (das issues ou DiscussOKBR), prefirindo o uso de links. Em caso de textos relevantes para esclarecimento conceitual, definições, revisão bibliográfica, etc. postar aqui nesta Wiki do *git do projeto* como tópico com prefixo "Glossário:". [ver [conclusões _issue 5_](https://github.com/okfn-brasil/identidade-digital/issues/5)]
 
 * ...
 
-* Todo merge com o master, deve ser realizado por uma pessoa diferente que fez o _pull request_. Ver [_issue 8_](https://github.com/okfn-brasil/identidade-digital/issues/8).
+* Todo merge com o master, deve ser realizado por uma pessoa diferente que fez o _pull request_. [ver [sugestão _issue 8_](https://github.com/okfn-brasil/identidade-digital/issues/8)]
