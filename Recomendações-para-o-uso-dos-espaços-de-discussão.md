@@ -24,6 +24,7 @@ A motivação para criar "regrinhas" e recomendações é que a OKBr ainda carec
 
 * Outros assuntos devem ser antes introduzidos no [DiscussOKBr](https://discuss.okfn.org/t/manifesto-sobre-identificacao-digital-no-brasil/4203). . Ver [_issue 1_](https://github.com/okfn-brasil/identidade-digital/issues/1).
 
+* Evitar textos longos ou copia/cola excessiva nos posts (das issues ou DiscussOKBR), prefirindo o uso de links. Em caso de textos relevantes para esclarecimento conceitual, definições, revisão bibliográfica, etc. postar aqui nesta Wiki do *git do projeto* como tópico com prefixo "Glossário:". Ver [_issue 5_](https://github.com/okfn-brasil/identidade-digital/issues/5).
 
 * ...
 
