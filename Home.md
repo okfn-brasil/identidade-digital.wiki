@@ -1,1 +1,1 @@
-Welcome to the identidade-digital wiki!
+Ver tópicos no sumário ao lado.
