@@ -1,5 +1,6 @@
+Texto de subsídio à discussão da [_issue_ 5](https://github.com/okfn-brasil/identidade-digital/issues/5).
 
-É difícil ser didático... Não misturemos a discussão em si com a minha (in)competência didática... Vou tentar explicar dando alguns exemplos.
+----
 
 É que nem matriz de chave de porta (chave física de metal), se você quer fazer uma **cópia fiel**, vai investir numa cópia do original, não na cópia-da-cópia-da-cópia... Mesmo que confie 100% no processo de cópia... 
  
@@ -7,7 +8,7 @@ Pensando nos dados do governo: Leis municipais da Câmara Municipal, mapas do IB
 
 Claro, *autoridade de dado* também pode ser pilantra, mas é justamente por isso que fazemos cópias dos dados deles: ... imaginemos... se o Cunha adultera a [Lei Federal 12965](http://www.lexml.gov.br/urn/urn:lex:br:federal:lei:2014-04-23;12965), na calada da noite, na virada de 2017... E a OKBR tem uma cópia (com SHA1, etc.) de 2016,  pode comparar. Dezenas de outras ONGs possuem as respectivas cópias de 2016, todos podemos dizer "olha foi adulterado!". **_Autoridade do dado_ não é santa, é apenas uma convenção** para não criar bagunça. 
 
-Resumo: apesar de a cópia e o original serem digitalmente indistinguíveis, há uma clara distinção entre o *original* (que fica na URL da *autoridade do dado*) e o copiado (fica no meu *pendrive*, no seu *server*, etc.).
+**Resumo**: apesar de a cópia e o original serem digitalmente indistinguíveis, há uma clara distinção entre o *original* (que fica na URL da *autoridade do dado*) e o copiado (fica no meu *pendrive*, no seu *server*, etc.).
 
 ------
 
