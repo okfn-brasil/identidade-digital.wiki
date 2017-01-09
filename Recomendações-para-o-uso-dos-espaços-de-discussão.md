@@ -18,14 +18,22 @@ A motivação para criar "regrinhas" e recomendações é que a OKBr ainda carec
 
    * outros: alguns outros tópicos necessários para a administração do projeto, busca de consenso, etc.
 
-## Recomendações
+## Recomendações gerais
 
 * As [issues](https://github.com/okfn-brasil/identidade-digital/issues) são para discutir _bugs_ e _enhancements_. [ver [conclusões _issue 1_](https://github.com/okfn-brasil/identidade-digital/issues/1)]
 
 * Outros assuntos devem ser antes introduzidos no [DiscussOKBr](https://discuss.okfn.org/t/manifesto-sobre-identificacao-digital-no-brasil/4203). [ver [conclusões _issue 1_](https://github.com/okfn-brasil/identidade-digital/issues/1)]
 
-* Evitar textos longos ou copia/cola excessiva nos posts (das issues ou DiscussOKBR), prefirindo o uso de links. Em caso de textos relevantes para esclarecimento conceitual, definições, revisão bibliográfica, etc. postar aqui nesta Wiki do *git do projeto* como tópico com prefixo "Glossário:". [ver [conclusões _issue 5_](https://github.com/okfn-brasil/identidade-digital/issues/5)]
+* Evitar textos longos ou copia/cola excessiva nos posts (das issues ou DiscussOKBR), prefirindo o uso de links.<br/> Em caso de textos relevantes para esclarecimento conceitual, definições, revisão bibliográfica, etc. postar aqui nesta Wiki do *git do projeto* como tópico com prefixo "Glossário:". [ver [conclusões _issue 5_](https://github.com/okfn-brasil/identidade-digital/issues/5)]
 
 * ...
 
+* Todo *commit* (alteração) deve citar as *issues* que contempla. <br/>Não havendo *issue* vinculada, rejeitar o *Pull Request* ou abrir uma *issue* nova expliando e citando ela, antes de realizar o Pull.  [ver [caso precedente da _issue 21_](https://github.com/okfn-brasil/identidade-digital/issues/21)]
+
 * Todo merge com o master, deve ser realizado por uma pessoa diferente que fez o _pull request_. [ver [sugestão _issue 8_](https://github.com/okfn-brasil/identidade-digital/issues/8)]
+
+## Recomendações específicas para um texto de manifesto
+
+* ... o texto precisa ser minimamente expressivo ou mesmo didático, mas sem perder concisão. O texto precisa ser enxuto...  <br/>Na OKBr toma-se como referência de "bom texto" a [OpenDefinition](http://opendefinition.org/od/2.0/pt-br/), o Manifesto X, e o Manifesto Y.
+
+* ...
